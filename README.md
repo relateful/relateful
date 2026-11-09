@@ -3,7 +3,7 @@ Hi 👋
 I'm **adam**, a full-stack developer & devops engineer passionate about keeping systems running and managing impactful projects.
 
 I work on various big projects using many tools like **Typescript**, **Python**, **Javascript**, **ORMs like Prisma** & more. Some of my projects:
-- **greed** a multipurpose Discord bot serving over 290,000 discord servers & 45,000,000 users. Made with [**discordeno**](https://github.com/discordeno/discordeno)
+- **greed** a multipurpose Discord bot serving over 310,000 discord servers & 50,000,000 users. Made with [**discordeno**](https://github.com/discordeno/discordeno)
 - **socl.gg** a biolink platform with over 80 customization options and 40 domains to choose from, competing with the big leagues while keeping most features free. Utilizies [Elysia](https://elysiajs.com/) with [Bun Runtime](https://bun.com/)
 
 
